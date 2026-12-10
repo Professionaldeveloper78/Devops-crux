@@ -10,7 +10,7 @@ node_modules: package-lock.json
 
 deps: node_modules
 
-.PHONY: all check build test clean ci deps lint package coverage
+.PHONY: all check build test clean ci deps lint package coverage serve
 
 all: test
 
@@ -40,6 +40,9 @@ coverage: build
 	node --test --experimental-test-coverage \
 		--test-reporter=spec --test-reporter-destination=stdout \
 		--test-reporter=lcov --test-reporter-destination=coverage/lcov.info
+
+serve: build ## run the site as a service (settings from the environment)
+	node tools/server.js
 
 clean:
 	@rm -rf $(OUT_DIR) coverage *.tgz
