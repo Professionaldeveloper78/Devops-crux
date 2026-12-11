@@ -22,11 +22,13 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.14.0",
-    "globals": "^17.14.0",
-    "markdown-it": "^15.0.3"
+    "globals": "^17.14.0"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Professionaldeveloper78/Devops-crux.git"
+  },
+  "dependencies": {
+    "markdown-it": "^15.0.3"
   }
 }
